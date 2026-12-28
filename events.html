@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>APEX</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- ========== MENÚ ========== -->
+    <header class="nav">
+        <a class="logo" href="index.html">
+            <i>
+                <svg width="1.3125rem" height="1.3125rem" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M11.375 1.75 2.625 12.25H10.5l-.875 7 8.75-10.5H10.5z" fill="currentColor" />
+                </svg>
+            </i>APEX<small>EXTREME SPORTS<br>GERMANY</small>
+        </a>
+        <nav aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="sports.html">Sports</a>
+            <a href="events.html" aria-current="page">Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a class="btn " href="contact.html">Join the crew<i>
+                <svg width="1.25rem" height="1.25rem" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5.83 14.17 14.17 5.83M5.83 5.83h8.34v8.34" stroke-width="2.4" />
+                </svg>
+            </i>
+        </a>
+    </header>
+    <main id="main" tabindex="-1">
+
+        <!-- ========== SECCIÓN ========== -->
+        <section class="hero page hevents">
+            <img class="bg" src="img/hero-events.webp" alt="Climber at a boulder competition in Munich">
+            <div class="hero-text">
+                <p class="eyebrow gold">Events &amp; Legends</p>
+                <h1>Where legends<br>are made</h1>
+                <p>The competitions that crown champions, the athletes who dominate them and the legends who started it all.</p>
+            </div>
+        </section>
+
+        <!-- ========== SECCIÓN ========== -->
+        <section class="section competitions">
+            <header class="head low">
+                <div>
+                    <p class="eyebrow ">Competitions</p>
+                    <h2>Germany’s<br>big events</h2>
+                </div>
+                <fieldset class="filters">
+                    <legend class="sr">Filter by sport</legend>
+                    <label>
+                        <input class="sr" type="radio" name="ef" id="ef-all" checked>All
+                    </label>
+                    <label>
+                        <input class="sr" type="radio" name="ef" id="ef-skate">Skate
+                    </label>
+                    <label>
+                        <input class="sr" type="radio" name="ef" id="ef-snow">Snow
+                    </label>
+                    <label>
+                        <input class="sr" type="radio" name="ef" id="ef-surf">Surf
+                    </label>
+                    <label>
+                        <input class="sr" type="radio" name="ef" id="ef-mtb">MTB
+                    </label>
+                </fieldset>
+            </header>
+            <div class="accordions">
+                <details name="events" open data-tags="">
+                    <summary>
+                        <span class="meta">Mar</span>
+                        <span class="title">IFSC Boulder Cup · Munich</span>
+                        <span class="toggle" aria-hidden="true"></span>
+                    </summary>
+                    <p>Climbing — Olympiapark, Munich. Nine Boulder World Cups were held here between 2010 and 2019, and the IFSC European Cup returned in March 2025.</p>
+                </details>
+                <details name="events" data-tags="skate mtb">
+                    <summary>
+                        <span class="meta">Jun</span>
+                        <span class="title">MASH Festival · Munich</span>
+                        <span class="toggle" aria-hidden="true"></span>
+                    </summary>
+                    <p>Skate · BMX · Wakeboard · MTB — Olympiapark, Munich. A free action sports festival since 2014, with about 60,000 visitors in 2026.</p>
+                </details>
+                <details name="events" data-tags="mtb">
+                    <summary>
+                        <span class="meta">Jul</span>
+                        <span class="title">UCI MTB Eliminator World Cup · Aalen</span>
+                        <span class="toggle" aria-hidden="true"></span>
+                    </summary>
+                    <p>Mountain biking — Aalen, Baden-Württemberg. Aalen hosted the final round of the 2026 UCI Mountain Bike Eliminator World Cup on 11 July.</p>
+                </details>
+                <details name="events" data-tags="">
+                    <summary>
+                        <span class="meta">Aug</span>
+                        <span class="title">German BMX Park Championships</span>
+                        <span class="toggle" aria-hidden="true"></span>
+                    </summary>
+                    <p>BMX — Darmstadt (2024 edition, 16–18 August). The national championship decides the best freestyle park riders in Germany.</p>
+                </details>
+                <details name="events" data-tags="snow">
+                    <summary>
+                        <span class="meta">Winter</span>
+                        <span class="title">FIS Snowboard World Cup · Berchtesgaden</span>
+                        <span class="toggle" aria-hidden="true"></span>
+                    </summary>
+                    <p>Snowboard — Berchtesgaden, Bavaria. A home race for German alpine snowboarders in the Alps.</p>
+                </details>
+                <details name="events" data-tags="skate">
+                    <summary>
+                        <span class="meta">Annual</span>
+                        <span class="title">German Skateboarding Championships</span>
+                        <span class="toggle" aria-hidden="true"></span>
+                    </summary>
+                    <p>Skateboarding — The national championship crowns the German champions every year; the 2018 edition took place in Düsseldorf.</p>
+                </details>
+            </div>
+            <p class="empty">No surf events listed yet.</p>
+            <p class="note">Dates change every year and 2027 calendars may not be published yet. Check each organiser’s official website.</p>
+        </section>
+
+        <!-- ========== SECCIÓN ========== -->
+        <section class="section top0">
+            <header class="head">
+                <div>
+                    <p class="eyebrow ">Top athletes</p>
+                    <h2>Germany’s<br>top athletes</h2>
+                </div>
+            </header>
+            <div class="athletes">
+                <article class="athlete">
+                    <img src="img/atleta-lilly-stoephasius.webp" alt="Lilly Stoephasius" loading="lazy">
+                    <div>
+                        <p>
+                            <b>Skateboarding</b>
+                            <span>Berlin</span>
+                        </p>
+                        <h3>Lilly Stoephasius</h3>
+                        <p>Three-time German park champion and Olympian in Tokyo and Paris.</p>
+                    </div>
+                </article>
+                <article class="athlete">
+                    <img src="img/atleta-ramona-hofmeister.webp" alt="Ramona Hofmeister" loading="lazy">
+                    <div>
+                        <p>
+                            <b>Snowboarding</b>
+                            <span>Bavaria</span>
+                        </p>
+                        <h3>Ramona Hofmeister</h3>
+                        <p>Olympic bronze medallist (2018) and three-time Alpine Snowboard World Cup overall champion.</p>
+                    </div>
+                </article>
+                <article class="athlete">
+                    <img src="img/atleta-sebastian-steudtner.webp" alt="Sebastian Steudtner" loading="lazy">
+                    <div>
+                        <p>
+                            <b>Surfing</b>
+                            <span>Nuremberg</span>
+                        </p>
+                        <h3>Sebastian Steudtner</h3>
+                        <p>Holds the Guinness record for the largest wave ever surfed: 26.21 m.</p>
+                    </div>
+                </article>
+                <article class="athlete">
+                    <img src="img/atleta-lara-lessmann.webp" alt="Lara Lessmann" loading="lazy">
+                    <div>
+                        <p>
+                            <b>BMX</b>
+                            <span>Berlin</span>
+                        </p>
+                        <h3>Lara Lessmann</h3>
+                        <p>World championship silver in freestyle park (2017) and Olympian in Tokyo 2020.</p>
+                    </div>
+                </article>
+                <article class="athlete">
+                    <img src="img/atleta-jan-hojer.webp" alt="Jan Hojer" loading="lazy">
+                    <div>
+                        <p>
+                            <b>Climbing</b>
+                            <span>Germany</span>
+                        </p>
+                        <h3>Jan Hojer</h3>
+                        <p>Won the Boulder World Cup in Munich in 2017.</p>
+                    </div>
+                </article>
+                <article class="athlete">
+                    <img src="img/atleta-nina-hoffmann.webp" alt="Nina Hoffmann" loading="lazy">
+                    <div>
+                        <p>
+                            <b>Mountain biking</b>
+                            <span>Germany</span>
+                        </p>
+                        <h3>Nina Hoffmann</h3>
+                        <p>German downhill champion and second overall in the 2023 UCI Downhill World Cup.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== SECCIÓN ========== -->
+        <section class="hall" id="hall">
+            <div class="section">
+                <header class="head">
+                    <div>
+                        <p class="eyebrow light">Hall of Fame</p>
+                        <h2>German<br>legends</h2>
+                    </div>
+                    <p>The German pioneers who changed what is possible.</p>
+                </header>
+                <div class="legends">
+                    <article>
+                        <div class="top">
+                            <span class="num">01</span>
+                            <i>
+                                <svg width="1.375rem" height="1.375rem" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M11.375 1.75 2.625 12.25H10.5l-.875 7 8.75-10.5H10.5z" fill="currentColor" />
+                                </svg>
+                            </i>
+                        </div>
+                        <p class="tag">Climbing</p>
+                        <h3>Wolfgang Güllich</h3>
+                        <p>Climbed Action Directe in 1991, the world’s first 9a.</p>
+                    </article>
+                    <article>
+                        <div class="top">
+                            <span class="num">02</span>
+                            <i>
+                                <svg width="1.375rem" height="1.375rem" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M11.375 1.75 2.625 12.25H10.5l-.875 7 8.75-10.5H10.5z" fill="currentColor" />
+                                </svg>
+                            </i>
+                        </div>
+                        <p class="tag">Climbing</p>
+                        <h3>Kurt Albert</h3>
+                        <p>Introduced the rotpunkt (redpoint) style in 1975.</p>
+                    </article>
+                    <article>
+                        <div class="top">
+                            <span class="num">03</span>
+                            <i>
+                                <svg width="1.375rem" height="1.375rem" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M11.375 1.75 2.625 12.25H10.5l-.875 7 8.75-10.5H10.5z" fill="currentColor" />
+                                </svg>
+                            </i>
+                        </div>
+                        <p class="tag">Snowboarding</p>
+                        <h3>Nicola Thost</h3>
+                        <p>First Olympic women’s halfpipe champion, Nagano 1998.</p>
+                    </article>
+                    <article>
+                        <div class="top">
+                            <span class="num">04</span>
+                            <i>
+                                <svg width="1.375rem" height="1.375rem" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M11.375 1.75 2.625 12.25H10.5l-.875 7 8.75-10.5H10.5z" fill="currentColor" />
+                                </svg>
+                            </i>
+                        </div>
+                        <p class="tag">Mountain biking</p>
+                        <h3>Hans Rey</h3>
+                        <p>Trials and freeride pioneer, Mountain Bike Hall of Fame 1999.</p>
+                    </article>
+                    <article>
+                        <div class="top">
+                            <span class="num">05</span>
+                            <i>
+                                <svg width="1.375rem" height="1.375rem" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M11.375 1.75 2.625 12.25H10.5l-.875 7 8.75-10.5H10.5z" fill="currentColor" />
+                                </svg>
+                            </i>
+                        </div>
+                        <p class="tag">Skateboarding</p>
+                        <h3>Titus Dittmann</h3>
+                        <p>Pioneer who helped bring skateboarding to Germany.</p>
+                    </article>
+                    <article>
+                        <div class="top">
+                            <span class="num">06</span>
+                            <i>
+                                <svg width="1.375rem" height="1.375rem" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M11.375 1.75 2.625 12.25H10.5l-.875 7 8.75-10.5H10.5z" fill="currentColor" />
+                                </svg>
+                            </i>
+                        </div>
+                        <p class="tag">Your suggestion</p>
+                        <h3>Missing a legend?</h3>
+                        <p>Tell us who should join the German Hall of Fame.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SECCIÓN ========== -->
+        <section class="section">
+            <header class="head">
+                <div>
+                    <p class="eyebrow ">Milestones</p>
+                    <h2>Moments that<br>made history</h2>
+                </div>
+            </header>
+            <ul class="timeline">
+                <li>
+                    <strong>1991</strong>
+                    <p>Wolfgang Güllich climbs Action Directe in the Frankenjura, the world’s first 9a.</p>
+                </li>
+                <li>
+                    <strong>1998</strong>
+                    <p>Nicola Thost wins the first Olympic women’s halfpipe gold in Nagano.</p>
+                </li>
+                <li>
+                    <strong>2020</strong>
+                    <p>Sebastian Steudtner rides a 26.21 m wave in Nazaré on 29 October.</p>
+                </li>
+                <li>
+                    <strong>2022</strong>
+                    <p>Munich hosts the European Championships, with climbing at the Königsplatz.</p>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- ========== PIE DE PÁGINA ========== -->
+    <footer class="footer">
+        <div class="brand">
+            <a class="logo" href="index.html">
+                <i>
+                    <svg width="1.3125rem" height="1.3125rem" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M11.375 1.75 2.625 12.25H10.5l-.875 7 8.75-10.5H10.5z" fill="currentColor" />
+                    </svg>
+                </i>APEX
+            </a>
+            <p>The home of extreme sports. Athletes, events and legends in one place.</p>
+            <form class="news" action="#">
+                <label class="sr" for="news">Email</label>
+                <input id="news" type="email" placeholder="Your email address" required>
+                <button type="submit" aria-label="Subscribe">
+                    <svg width="1.25rem" height="1.25rem" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5.83 14.17 14.17 5.83M5.83 5.83h8.34v8.34" stroke-width="2.4" />
+                    </svg>
+                </button>
+            </form>
+        </div>
+        <div>
+            <h2>Explore</h2>
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="sports.html">Sports</a>
+                </li>
+                <li>
+                    <a href="events.html">Events</a>
+                </li>
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2>Disciplines</h2>
+            <ul>
+                <li>
+                    <a href="sports.html#skateboarding">Skateboarding</a>
+                </li>
+                <li>
+                    <a href="sports.html#snowboarding">Snowboarding</a>
+                </li>
+                <li>
+                    <a href="sports.html#surfing">Surfing</a>
+                </li>
+                <li>
+                    <a href="sports.html#bmx">BMX</a>
+                </li>
+                <li>
+                    <a href="sports.html#climbing">Climbing</a>
+                </li>
+                <li>
+                    <a href="sports.html#mountain-biking">Mountain biking</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2>Get in touch</h2>
+            <ul>
+                <li>
+                    <a href="mailto:hello@apex-xsports.com">hello@apex-xsports.com</a>
+                </li>
+                <li>Berlin, Germany</li>
+                <li>Replies within 48 h</li>
+            </ul>
+        </div>
+        
+    </footer>
+</body>
+
+</html>
