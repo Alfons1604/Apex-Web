@@ -11,7 +11,7 @@
 <body>
     <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Menú principal -->
+    <!-- Menú -->
     <header class="nav">
         <a class="logo" href="index.html">
             <i>
@@ -46,13 +46,22 @@
         </section>
 
         <!-- Lista de deportes -->
-        <div class="sports">
+        <nav class="jump" aria-label="Sports">
+            <a href="#skateboarding">Skateboarding</a>
+            <a href="#snowboarding">Snowboarding</a>
+            <a href="#surfing">Surfing</a>
+            <a href="#bmx">BMX</a>
+            <a href="#climbing">Climbing</a>
+            <a href="#mountain-biking">Mountain biking</a>
+        </nav>
 
-            <!-- Skateboarding -->
+        <div class="sports">
             <article class="sport" id="skateboarding">
-                <img src="img/skateboarding.webp" alt="Skateboarding" loading="lazy">
-                <div class="info-col">
+                <div class="photo">
+                    <img src="img/skateboarding.webp" alt="Skateboarding" loading="lazy">
                     <span class="num">01</span>
+                </div>
+                <div class="info-col">
                     <h2>Skateboarding</h2>
                     <p class="desc">Concrete, rails and gravity. From backyard pools to Olympic parks, skating turns the city into a playground.</p>
                     <dl>
@@ -69,23 +78,43 @@
                             <dd>Year-round</dd>
                         </div>
                     </dl>
-                    <div class="accordions">
-                        <details name="skateboarding" open>
-                            <summary>
-                                <span class="meta">Gear</span>
-                                <span class="title">Essential gear</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>Deck, trucks, wheels, bearings, helmet, knee and wrist guards.</p>
-                        </details>
-                        <details name="skateboarding">
-                            <summary>
-                                <span class="meta">Moves</span>
-                                <span class="title">Key tricks to learn</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>Ollie, kickflip, grind, drop-in.</p>
-                        </details>
+                    <div class="tabs">
+                        <input class="sr t1" type="radio" name="tab-skateboarding" id="skateboarding-1" checked>
+                        <label for="skateboarding-1">About</label>
+                        <input class="sr t2" type="radio" name="tab-skateboarding" id="skateboarding-2">
+                        <label for="skateboarding-2">Styles</label>
+                        <input class="sr t3" type="radio" name="tab-skateboarding" id="skateboarding-3">
+                        <label for="skateboarding-3">Germany</label>
+                        <input class="sr t4" type="radio" name="tab-skateboarding" id="skateboarding-4">
+                        <label for="skateboarding-4">Gear &amp; tricks</label>
+                        <input class="sr t5" type="radio" name="tab-skateboarding" id="skateboarding-5">
+                        <label for="skateboarding-5">Links</label>
+                        <input class="sr t6" type="radio" name="tab-skateboarding" id="skateboarding-6">
+                        <label for="skateboarding-6">History</label>
+                        <input class="sr t7" type="radio" name="tab-skateboarding" id="skateboarding-7">
+                        <label for="skateboarding-7">Safety</label>
+                        <div class="panel p6">
+                            <p>In the 1950s surfers in California fixed wheels to boards. Better urethane wheels arrived in the 1970s, and skating made its Olympic debut at the Tokyo 2020 Games.</p>
+                        </div>
+                        <div class="panel p7">
+                            <p>Start on flat ground. Wear a helmet, wrist guards and knee pads, and learn how to fall.</p>
+                        </div>
+                        <div class="panel p1">
+                    <p>Skateboarding means riding and doing tricks on a board with four wheels. It began in California, when surfers looked for something to ride without waves, and it became an Olympic sport in Tokyo 2020.</p>
+                        </div>
+                        <div class="panel p2">
+                    <p>Street uses stairs, rails and ledges. Park takes place in bowls with curved walls. Vert is ridden on a tall half-pipe.</p>
+                        </div>
+                        <div class="panel p3">
+                    <p>Skate parks are found in most German cities, and national championships crown new champions every year.</p>
+                        </div>
+                        <div class="panel p4">
+                    <p><strong>Gear:</strong> Deck, trucks, wheels, bearings, helmet, knee and wrist guards.</p>
+                    <p><strong>Tricks:</strong> Ollie, kickflip, grind, drop-in.</p>
+                        </div>
+                        <div class="panel p5">
+                    <p><a href="https://en.wikipedia.org/wiki/Skateboarding" target="_blank" rel="noopener">Skateboarding</a></p>
+                        </div>
                     </div>
                     <a class="btn alt" href="https://www.youtube.com/results?search_query=skateboarding+germany" target="_blank" rel="noopener">Watch top clips<i>
                             <svg width="1.25rem" height="1.25rem" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -94,13 +123,28 @@
                         </i>
                     </a>
                 </div>
+                <div class="story">
+                    <section>
+                        <h3>How it works</h3>
+                        <p>A skateboard is a wooden deck mounted on two metal axles, called trucks, with four small wheels. The rider stands sideways, pushes with one foot and steers by leaning. Almost everything starts with the ollie: you snap the tail against the ground and slide the front foot up, so the board jumps with you even though nothing holds it to your shoes.</p>
+                    </section>
+                    <section>
+                        <h3>What it feels like</h3>
+                        <p>Skating is less about winning than about solving a problem. A skater may try the same trick fifty times, falling and getting up, until the board finally lands under their feet. Each trick teaches balance, timing and patience, and every rider develops a personal style. In competitions, judges look at difficulty, speed, control and originality.</p>
+                    </section>
+                    <section>
+                        <h3>Getting started</h3>
+                        <p>Start with a complete board, a helmet and pads on flat, smooth ground. Learn to push, turn and stop before trying any trick, and practise falling safely by bending your knees and rolling. Skate parks are good places to learn because other riders usually share advice. Expect the first ollie to take weeks.</p>
+                    </section>
+                </div>
             </article>
 
-            <!-- Snowboarding -->
             <article class="sport" id="snowboarding">
-                <img src="img/snowboarding.webp" alt="Snowboarding" loading="lazy">
-                <div class="info-col">
+                <div class="photo">
+                    <img src="img/snowboarding.webp" alt="Snowboarding" loading="lazy">
                     <span class="num">02</span>
+                </div>
+                <div class="info-col">
                     <h2>Snowboarding</h2>
                     <p class="desc">One board, endless mountain. Carve fresh powder or fly through halfpipes and slopestyle courses.</p>
                     <dl>
@@ -117,23 +161,43 @@
                             <dd>Dec – Mar</dd>
                         </div>
                     </dl>
-                    <div class="accordions">
-                        <details name="snowboarding">
-                            <summary>
-                                <span class="meta">Gear</span>
-                                <span class="title">Essential gear</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>Board, bindings, boots, helmet, goggles, waterproof layers.</p>
-                        </details>
-                        <details name="snowboarding">
-                            <summary>
-                                <span class="meta">Moves</span>
-                                <span class="title">Key tricks to learn</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>Carving, 180, backside air, rail slide.</p>
-                        </details>
+                    <div class="tabs">
+                        <input class="sr t1" type="radio" name="tab-snowboarding" id="snowboarding-1" checked>
+                        <label for="snowboarding-1">About</label>
+                        <input class="sr t2" type="radio" name="tab-snowboarding" id="snowboarding-2">
+                        <label for="snowboarding-2">Styles</label>
+                        <input class="sr t3" type="radio" name="tab-snowboarding" id="snowboarding-3">
+                        <label for="snowboarding-3">Germany</label>
+                        <input class="sr t4" type="radio" name="tab-snowboarding" id="snowboarding-4">
+                        <label for="snowboarding-4">Gear &amp; tricks</label>
+                        <input class="sr t5" type="radio" name="tab-snowboarding" id="snowboarding-5">
+                        <label for="snowboarding-5">Links</label>
+                        <input class="sr t6" type="radio" name="tab-snowboarding" id="snowboarding-6">
+                        <label for="snowboarding-6">History</label>
+                        <input class="sr t7" type="radio" name="tab-snowboarding" id="snowboarding-7">
+                        <label for="snowboarding-7">Safety</label>
+                        <div class="panel p6">
+                            <p>In 1965 Sherman Poppen built the Snurfer, a toy for riding on snow. Boards and bindings improved over the next decades, and snowboarding joined the Olympics in 1998.</p>
+                        </div>
+                        <div class="panel p7">
+                            <p>Wear a helmet and wrist guards, check the avalanche report and stay on marked slopes while you learn.</p>
+                        </div>
+                        <div class="panel p1">
+                    <p>Snowboarding is sliding down snow while standing sideways on a single board. It grew in the USA from the 1960s and has been an Olympic sport since Nagano 1998.</p>
+                        </div>
+                        <div class="panel p2">
+                    <p>Race, snowboardcross, halfpipe, slopestyle and big air are the Olympic disciplines.</p>
+                        </div>
+                        <div class="panel p3">
+                    <p>The Bavarian Alps are the home of the sport in Germany. Snowboard Germany runs the national team.</p>
+                        </div>
+                        <div class="panel p4">
+                    <p><strong>Gear:</strong> Board, bindings, boots, helmet, goggles, waterproof layers.</p>
+                    <p><strong>Tricks:</strong> Carving, 180, backside air, rail slide.</p>
+                        </div>
+                        <div class="panel p5">
+                    <p><a href="https://en.wikipedia.org/wiki/Snowboarding" target="_blank" rel="noopener">Snowboarding</a> · <a href="https://www.snowboardgermany.com/" target="_blank" rel="noopener">Snowboard Germany</a></p>
+                        </div>
                     </div>
                     <a class="btn alt" href="https://www.youtube.com/results?search_query=snowboarding+zugspitze" target="_blank" rel="noopener">Watch top clips<i>
                             <svg width="1.25rem" height="1.25rem" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -142,13 +206,28 @@
                         </i>
                     </a>
                 </div>
+                <div class="story">
+                    <section>
+                        <h3>How it works</h3>
+                        <p>In snowboarding both feet are fixed to one wide board by bindings, and the rider faces sideways down the slope. There are no poles. To turn, you tilt the board onto its edge, using the toes or the heels. This is called carving, and a good carve leaves a thin, clean line in the snow instead of a skid.</p>
+                    </section>
+                    <section>
+                        <h3>What it feels like</h3>
+                        <p>The sport can be very different depending on the terrain. Racers go between gates as fast as possible, freestyle riders spin and grab the board over jumps and rails, and freeriders look for untouched powder away from the groomed runs. Outside marked slopes there is a real avalanche risk, so training and safety equipment are essential.</p>
+                    </section>
+                    <section>
+                        <h3>Getting started</h3>
+                        <p>Beginners usually fall a lot during the first two days, often on their wrists and tailbone, so wrist guards and padded shorts help. A lesson with an instructor saves time: you first learn to slide sideways, then to link turns. Wear waterproof layers and check the weather and snow report before going up.</p>
+                    </section>
+                </div>
             </article>
 
-            <!-- Surfing -->
             <article class="sport" id="surfing">
-                <img src="img/surfing.webp" alt="Surfing" loading="lazy">
-                <div class="info-col">
+                <div class="photo">
+                    <img src="img/surfing.webp" alt="Surfing" loading="lazy">
                     <span class="num">03</span>
+                </div>
+                <div class="info-col">
                     <h2>Surfing</h2>
                     <p class="desc">Read the ocean, pick your wave and ride its energy. Surfing is balance, patience and pure instinct.</p>
                     <dl>
@@ -165,23 +244,43 @@
                             <dd>Autumn – Winter swells</dd>
                         </div>
                     </dl>
-                    <div class="accordions">
-                        <details name="surfing">
-                            <summary>
-                                <span class="meta">Gear</span>
-                                <span class="title">Essential gear</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>Board, leash, wax, wetsuit, rash guard, fins.</p>
-                        </details>
-                        <details name="surfing">
-                            <summary>
-                                <span class="meta">Moves</span>
-                                <span class="title">Key tricks to learn</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>Paddle, pop-up, cutback, tube ride.</p>
-                        </details>
+                    <div class="tabs">
+                        <input class="sr t1" type="radio" name="tab-surfing" id="surfing-1" checked>
+                        <label for="surfing-1">About</label>
+                        <input class="sr t2" type="radio" name="tab-surfing" id="surfing-2">
+                        <label for="surfing-2">Styles</label>
+                        <input class="sr t3" type="radio" name="tab-surfing" id="surfing-3">
+                        <label for="surfing-3">Germany</label>
+                        <input class="sr t4" type="radio" name="tab-surfing" id="surfing-4">
+                        <label for="surfing-4">Gear &amp; tricks</label>
+                        <input class="sr t5" type="radio" name="tab-surfing" id="surfing-5">
+                        <label for="surfing-5">Links</label>
+                        <input class="sr t6" type="radio" name="tab-surfing" id="surfing-6">
+                        <label for="surfing-6">History</label>
+                        <input class="sr t7" type="radio" name="tab-surfing" id="surfing-7">
+                        <label for="surfing-7">Safety</label>
+                        <div class="panel p6">
+                            <p>Surfing was part of life in Polynesia and Hawaii for centuries. Duke Kahanamoku made it popular around the world in the early 1900s, and it became Olympic at Tokyo 2020.</p>
+                        </div>
+                        <div class="panel p7">
+                            <p>You must be a strong swimmer. River waves can have hidden rocks and strong currents, so follow local rules.</p>
+                        </div>
+                        <div class="panel p1">
+                    <p>Surfing means standing on a board and riding a moving wave. It comes from Polynesia. In rivers, surfers ride a standing wave that stays in the same place.</p>
+                        </div>
+                        <div class="panel p2">
+                    <p>Shortboard and longboard are used in the ocean. Rapid surfing is done on river waves.</p>
+                        </div>
+                        <div class="panel p3">
+                    <p>The Eisbach wave in Munich has been surfed since the 1970s and surfing there has been officially allowed since 2010.</p>
+                        </div>
+                        <div class="panel p4">
+                    <p><strong>Gear:</strong> Board, leash, wax, wetsuit, rash guard, fins.</p>
+                    <p><strong>Tricks:</strong> Paddle, pop-up, cutback, tube ride.</p>
+                        </div>
+                        <div class="panel p5">
+                    <p><a href="https://en.wikipedia.org/wiki/Surfing" target="_blank" rel="noopener">Surfing</a> · <a href="https://wellenreitverband.de/" target="_blank" rel="noopener">German Surfing Association</a></p>
+                        </div>
                     </div>
                     <a class="btn alt" href="https://www.youtube.com/results?search_query=eisbach+surfing+munich" target="_blank" rel="noopener">Watch top clips<i>
                             <svg width="1.25rem" height="1.25rem" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -190,13 +289,28 @@
                         </i>
                     </a>
                 </div>
+                <div class="story">
+                    <section>
+                        <h3>How it works</h3>
+                        <p>A surfer lies on the board and paddles with both arms to match the speed of a wave. When the wave starts to push, the surfer jumps to their feet in one movement, the pop-up, and rides across the face of the wave. On the ocean, much of the session is spent waiting, watching the sea and choosing the right wave.</p>
+                    </section>
+                    <section>
+                        <h3>What it feels like</h3>
+                        <p>River surfing works the other way round. The water flows towards the surfer while the wave stays in one place, so riders jump in from the bank and take turns. A fall sends you downstream within seconds. River waves can be shallow, with rocks or concrete underneath, which is why they are not a place for first lessons.</p>
+                    </section>
+                    <section>
+                        <h3>Getting started</h3>
+                        <p>Learn to swim well before you learn to surf. Start on a long, soft board in small waves with a school or instructor. Never go alone, find out about currents, and respect the order of surfers already in the water: the rider closest to the breaking part of the wave normally has priority.</p>
+                    </section>
+                </div>
             </article>
 
-            <!-- BMX -->
             <article class="sport" id="bmx">
-                <img src="img/bmx.webp" alt="BMX" loading="lazy">
-                <div class="info-col">
+                <div class="photo">
+                    <img src="img/bmx.webp" alt="BMX" loading="lazy">
                     <span class="num">04</span>
+                </div>
+                <div class="info-col">
                     <h2>BMX</h2>
                     <p class="desc">Small bike, huge air. BMX riders land precise tricks on ramps, streets and dirt jumps.</p>
                     <dl>
@@ -213,23 +327,43 @@
                             <dd>Year-round</dd>
                         </div>
                     </dl>
-                    <div class="accordions">
-                        <details name="bmx">
-                            <summary>
-                                <span class="meta">Gear</span>
-                                <span class="title">Essential gear</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>BMX bike, full-face or open helmet, gloves, pads, flat shoes.</p>
-                        </details>
-                        <details name="bmx">
-                            <summary>
-                                <span class="meta">Moves</span>
-                                <span class="title">Key tricks to learn</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>Bunny hop, manual, barspin, tailwhip.</p>
-                        </details>
+                    <div class="tabs">
+                        <input class="sr t1" type="radio" name="tab-bmx" id="bmx-1" checked>
+                        <label for="bmx-1">About</label>
+                        <input class="sr t2" type="radio" name="tab-bmx" id="bmx-2">
+                        <label for="bmx-2">Styles</label>
+                        <input class="sr t3" type="radio" name="tab-bmx" id="bmx-3">
+                        <label for="bmx-3">Germany</label>
+                        <input class="sr t4" type="radio" name="tab-bmx" id="bmx-4">
+                        <label for="bmx-4">Gear &amp; tricks</label>
+                        <input class="sr t5" type="radio" name="tab-bmx" id="bmx-5">
+                        <label for="bmx-5">Links</label>
+                        <input class="sr t6" type="radio" name="tab-bmx" id="bmx-6">
+                        <label for="bmx-6">History</label>
+                        <input class="sr t7" type="radio" name="tab-bmx" id="bmx-7">
+                        <label for="bmx-7">Safety</label>
+                        <div class="panel p6">
+                            <p>Children in California began racing bicycles on dirt tracks in the early 1970s. BMX racing became Olympic in 2008 and freestyle park followed at Tokyo 2020.</p>
+                        </div>
+                        <div class="panel p7">
+                            <p>Use a full-face helmet for racing and dirt jumps. Check brakes, tyres and pegs before riding.</p>
+                        </div>
+                        <div class="panel p1">
+                    <p>BMX is riding small, strong bikes with 20 inch wheels. It started in California when children copied motocross on their bicycles.</p>
+                        </div>
+                        <div class="panel p2">
+                    <p>Racing is a sprint on a dirt track. Freestyle includes park, street, dirt, vert and flatland.</p>
+                        </div>
+                        <div class="panel p3">
+                    <p>Mellowpark in Berlin is one of the best known places, with space for both racing and freestyle.</p>
+                        </div>
+                        <div class="panel p4">
+                    <p><strong>Gear:</strong> BMX bike, full-face or open helmet, gloves, pads, flat shoes.</p>
+                    <p><strong>Tricks:</strong> Bunny hop, manual, barspin, tailwhip.</p>
+                        </div>
+                        <div class="panel p5">
+                    <p><a href="https://en.wikipedia.org/wiki/BMX" target="_blank" rel="noopener">BMX</a></p>
+                        </div>
                     </div>
                     <a class="btn alt" href="https://www.youtube.com/results?search_query=bmx+mellowpark+berlin" target="_blank" rel="noopener">Watch top clips<i>
                             <svg width="1.25rem" height="1.25rem" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -238,13 +372,28 @@
                         </i>
                     </a>
                 </div>
+                <div class="story">
+                    <section>
+                        <h3>How it works</h3>
+                        <p>BMX stands for bicycle motocross. The bikes have 20 inch wheels, a short, strong frame and a single gear, so they are easy to throw around in the air. Riders stand up most of the time. The basic skill is the bunny hop, lifting first the front wheel and then the back one to jump without a ramp.</p>
+                    </section>
+                    <section>
+                        <h3>What it feels like</h3>
+                        <p>Racing puts up to eight riders on a dirt track full of jumps and banked corners, and a lap lasts less than a minute. Freestyle is different: there is no finish line, and riders use ramps, walls and rails to perform spins, flips and tricks such as the tailwhip, where the frame turns a full circle under the rider.</p>
+                    </section>
+                    <section>
+                        <h3>Getting started</h3>
+                        <p>A helmet is essential, and gloves, knee pads and shin guards prevent many cuts. Check the brakes, tyres and bolts before every session. Begin by riding smoothly around a park, learning to pump the ramps to gain speed without pedalling, and only then try to leave the ground.</p>
+                    </section>
+                </div>
             </article>
 
-            <!-- Climbing -->
             <article class="sport" id="climbing">
-                <img src="img/climbing.webp" alt="Climbing" loading="lazy">
-                <div class="info-col">
+                <div class="photo">
+                    <img src="img/climbing.webp" alt="Climbing" loading="lazy">
                     <span class="num">05</span>
+                </div>
+                <div class="info-col">
                     <h2>Climbing</h2>
                     <p class="desc">Boulders, walls and cliffs. Climbing mixes power, technique and a calm mind under pressure.</p>
                     <dl>
@@ -261,23 +410,43 @@
                             <dd>Year-round (indoor)</dd>
                         </div>
                     </dl>
-                    <div class="accordions">
-                        <details name="climbing">
-                            <summary>
-                                <span class="meta">Gear</span>
-                                <span class="title">Essential gear</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>Shoes, chalk bag, harness, rope, quickdraws, helmet.</p>
-                        </details>
-                        <details name="climbing">
-                            <summary>
-                                <span class="meta">Moves</span>
-                                <span class="title">Key tricks to learn</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>Heel hook, flagging, dyno, smearing.</p>
-                        </details>
+                    <div class="tabs">
+                        <input class="sr t1" type="radio" name="tab-climbing" id="climbing-1" checked>
+                        <label for="climbing-1">About</label>
+                        <input class="sr t2" type="radio" name="tab-climbing" id="climbing-2">
+                        <label for="climbing-2">Styles</label>
+                        <input class="sr t3" type="radio" name="tab-climbing" id="climbing-3">
+                        <label for="climbing-3">Germany</label>
+                        <input class="sr t4" type="radio" name="tab-climbing" id="climbing-4">
+                        <label for="climbing-4">Gear &amp; tricks</label>
+                        <input class="sr t5" type="radio" name="tab-climbing" id="climbing-5">
+                        <label for="climbing-5">Links</label>
+                        <input class="sr t6" type="radio" name="tab-climbing" id="climbing-6">
+                        <label for="climbing-6">History</label>
+                        <input class="sr t7" type="radio" name="tab-climbing" id="climbing-7">
+                        <label for="climbing-7">Safety</label>
+                        <div class="panel p6">
+                            <p>The sandstone towers of Saxon Switzerland were an early home of free climbing. In 1975 Kurt Albert introduced the redpoint style in the Frankenjura.</p>
+                        </div>
+                        <div class="panel p7">
+                            <p>Take a belay course before using a rope, check knots and harness with your partner and use mats for bouldering.</p>
+                        </div>
+                        <div class="panel p1">
+                    <p>Climbing means going up rock or artificial walls using your hands and feet. Sport climbing made its Olympic debut in Tokyo 2020.</p>
+                        </div>
+                        <div class="panel p2">
+                    <p>Bouldering uses low walls without a rope. Lead climbs high with a rope. Speed is a race to the top.</p>
+                        </div>
+                        <div class="panel p3">
+                    <p>Frankenjura in Bavaria has thousands of routes, including Action Directe, the first 9a.</p>
+                        </div>
+                        <div class="panel p4">
+                    <p><strong>Gear:</strong> Shoes, chalk bag, harness, rope, quickdraws, helmet.</p>
+                    <p><strong>Tricks:</strong> Heel hook, flagging, dyno, smearing.</p>
+                        </div>
+                        <div class="panel p5">
+                    <p><a href="https://en.wikipedia.org/wiki/Climbing" target="_blank" rel="noopener">Climbing</a> · <a href="https://www.alpenverein.de/" target="_blank" rel="noopener">German Alpine Club</a></p>
+                        </div>
                     </div>
                     <a class="btn alt" href="https://www.youtube.com/results?search_query=climbing+frankenjura" target="_blank" rel="noopener">Watch top clips<i>
                             <svg width="1.25rem" height="1.25rem" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -286,13 +455,28 @@
                         </i>
                     </a>
                 </div>
+                <div class="story">
+                    <section>
+                        <h3>How it works</h3>
+                        <p>Climbing looks like a test of strength, but good climbers push mostly with their legs and keep their arms straight to save energy. Every route is a puzzle: you have to read the holds, plan the moves and decide where to rest. Routes have grades, so you can measure your progress from easy walls to extreme overhangs.</p>
+                    </section>
+                    <section>
+                        <h3>What it feels like</h3>
+                        <p>In bouldering the walls are low and mats cushion the falls. In sport climbing a rope is clipped into fixed anchors, while a partner on the ground, the belayer, controls it and stops any fall. Trust and communication between both are just as important as technique, and they always check each other before starting.</p>
+                    </section>
+                    <section>
+                        <h3>Getting started</h3>
+                        <p>An indoor gym is the safest place to begin. You can rent shoes and a harness, and take a course to learn how to tie in and belay. Warm up your fingers carefully, because tendons adapt much more slowly than muscles. Outdoors, respect closed areas that protect nesting birds and plants.</p>
+                    </section>
+                </div>
             </article>
 
-            <!-- Mountain biking -->
             <article class="sport" id="mountain-biking">
-                <img src="img/mountain-biking.webp" alt="Mountain biking" loading="lazy">
-                <div class="info-col">
+                <div class="photo">
+                    <img src="img/mountain-biking.webp" alt="Mountain biking" loading="lazy">
                     <span class="num">06</span>
+                </div>
+                <div class="info-col">
                     <h2>Mountain biking</h2>
                     <p class="desc">Roots, rocks and steep drops. Downhill and enduro riders chase speed on the wildest trails.</p>
                     <dl>
@@ -309,23 +493,43 @@
                             <dd>Spring – Autumn</dd>
                         </div>
                     </dl>
-                    <div class="accordions">
-                        <details name="mountain-biking">
-                            <summary>
-                                <span class="meta">Gear</span>
-                                <span class="title">Essential gear</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>Full-suspension bike, full-face helmet, gloves, knee and elbow pads.</p>
-                        </details>
-                        <details name="mountain-biking">
-                            <summary>
-                                <span class="meta">Moves</span>
-                                <span class="title">Key tricks to learn</span>
-                                <span class="toggle" aria-hidden="true"></span>
-                            </summary>
-                            <p>Cornering, drops, manuals, braking control.</p>
-                        </details>
+                    <div class="tabs">
+                        <input class="sr t1" type="radio" name="tab-mountain-biking" id="mountain-biking-1" checked>
+                        <label for="mountain-biking-1">About</label>
+                        <input class="sr t2" type="radio" name="tab-mountain-biking" id="mountain-biking-2">
+                        <label for="mountain-biking-2">Styles</label>
+                        <input class="sr t3" type="radio" name="tab-mountain-biking" id="mountain-biking-3">
+                        <label for="mountain-biking-3">Germany</label>
+                        <input class="sr t4" type="radio" name="tab-mountain-biking" id="mountain-biking-4">
+                        <label for="mountain-biking-4">Gear &amp; tricks</label>
+                        <input class="sr t5" type="radio" name="tab-mountain-biking" id="mountain-biking-5">
+                        <label for="mountain-biking-5">Links</label>
+                        <input class="sr t6" type="radio" name="tab-mountain-biking" id="mountain-biking-6">
+                        <label for="mountain-biking-6">History</label>
+                        <input class="sr t7" type="radio" name="tab-mountain-biking" id="mountain-biking-7">
+                        <label for="mountain-biking-7">Safety</label>
+                        <div class="panel p6">
+                            <p>Riders in Marin County raced modified bicycles down dirt roads in the 1970s. Cross-country mountain biking became an Olympic sport at Atlanta 1996.</p>
+                        </div>
+                        <div class="panel p7">
+                            <p>Inspect the trail first, wear protection and only ride jumps that match your level.</p>
+                        </div>
+                        <div class="panel p1">
+                    <p>Mountain biking is cycling off road on bikes with wide tyres and suspension. It developed in northern California in the 1970s.</p>
+                        </div>
+                        <div class="panel p2">
+                    <p>Cross-country is about endurance. Downhill is a timed descent. Enduro and freeride mix speed, technique and jumps.</p>
+                        </div>
+                        <div class="panel p3">
+                    <p>Bike parks such as Winterberg offer downhill tracks and jumps, using lifts to get back to the top.</p>
+                        </div>
+                        <div class="panel p4">
+                    <p><strong>Gear:</strong> Full-suspension bike, full-face helmet, gloves, knee and elbow pads.</p>
+                    <p><strong>Tricks:</strong> Cornering, drops, manuals, braking control.</p>
+                        </div>
+                        <div class="panel p5">
+                    <p><a href="https://en.wikipedia.org/wiki/Mountain_biking" target="_blank" rel="noopener">Mountain biking</a></p>
+                        </div>
                     </div>
                     <a class="btn alt" href="https://www.youtube.com/results?search_query=winterberg+downhill" target="_blank" rel="noopener">Watch top clips<i>
                             <svg width="1.25rem" height="1.25rem" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -334,7 +538,22 @@
                         </i>
                     </a>
                 </div>
+                <div class="story">
+                    <section>
+                        <h3>How it works</h3>
+                        <p>A mountain bike has wide, knobby tyres for grip, powerful disc brakes and suspension that absorbs rocks and roots. On the trail the rider rises from the saddle, bends arms and legs and lets the bike move underneath. Looking far ahead, not at the front wheel, is one of the first lessons.</p>
+                    </section>
+                    <section>
+                        <h3>What it feels like</h3>
+                        <p>Each style asks for something different. Cross-country riders need stamina for long climbs, downhill riders race one at a time against the clock, and enduro combines timed descents with pedalling between them. Freeriders care less about time and more about big drops, wooden ramps and creative lines.</p>
+                    </section>
+                    <section>
+                        <h3>Getting started</h3>
+                        <p>Choose trails marked for your level, and ride a new section slowly first. Wear a helmet and gloves, and add a full-face helmet and pads for downhill. Carry water, a spare inner tube and basic tools. Stay on the path, slow down for walkers and leave the forest as you found it.</p>
+                    </section>
+                </div>
             </article>
+
         </div>
     </main>
 
