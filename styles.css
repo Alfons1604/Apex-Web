@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap');
 
-/* ========== COLORES Y VARIABLES ========== */
+/* Colores y variables */
 
 :root {
     --alabastro: #ECEDEF;
@@ -18,7 +18,7 @@
     interpolate-size: allow-keywords;
 }
 
-/* ========== BASE Y TIPOGRAFÍA ========== */
+/* Estilos base y tipografía */
 
 * {
     box-sizing: border-box;
@@ -95,7 +95,7 @@ h2 {
     line-height: 1.08;
 }
 
-/* ========== SECCIONES Y TITULARES ========== */
+/* Secciones y titulares */
 
 .section {
     padding: 104px var(--lado);
@@ -168,7 +168,7 @@ h2 {
     line-height: 26px;
 }
 
-/* ========== LOGO, MENÚ Y BOTONES ========== */
+/* Logo, menú y botones */
 
 .logo {
     display: inline-flex;
@@ -294,7 +294,7 @@ h2 {
     color: var(--alabastro);
 }
 
-/* ========== PORTADAS ========== */
+/* Portadas */
 
 .hero {
     display: grid;
@@ -452,7 +452,7 @@ h2 {
     letter-spacing: .02em;
 }
 
-/* ========== HOME: PRESENTACIÓN Y CIFRAS ========== */
+/* Inicio: presentación y cifras */
 
 .intro {
     display: grid;
@@ -518,7 +518,7 @@ h2 {
     text-transform: uppercase;
 }
 
-/* ========== HOME: MOSAICO DE DEPORTES (GRID-TEMPLATE-AREAS) ========== */
+/* Inicio: mosaico de deportes */
 
 .bento {
     display: grid;
@@ -653,7 +653,7 @@ h2 {
     line-height: 52px;
 }
 
-/* ========== HOME: FESTIVAL DESTACADO ========== */
+/* Inicio: festival destacado */
 
 .feature {
     display: grid;
@@ -739,7 +739,7 @@ h2 {
     letter-spacing: 0;
 }
 
-/* ========== FILTROS ========== */
+/* Filtros */
 
 .filters {
     display: flex;
@@ -790,27 +790,9 @@ h2 {
     display: block;
 }
 
-/* ========== HOME: VÍDEOS ========== */
+/* Inicio: vídeos */
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* ========== DESPLEGABLES (PREGUNTAS Y EVENTOS) ========== */
+/* Preguntas y eventos desplegables */
 
 .faq {
     display: grid;
@@ -891,7 +873,7 @@ details > p {
     line-height: 26px;
 }
 
-/* ========== LLAMADA "ENVÍA TU VÍDEO" ========== */
+/* Invitación a enviar un vídeo */
 
 .clip-wrap {
     padding: 0 var(--lado) 80px;
@@ -935,7 +917,7 @@ details > p {
     background: var(--carmesi);
 }
 
-/* ========== PÁGINA SPORTS (ZIGZAG) ========== */
+/* Página de deportes: diseño en zigzag */
 
 .sports {
     flex-direction: column;
@@ -1046,7 +1028,7 @@ dd {
     margin-top: 22px;
 }
 
-/* ========== PÁGINA EVENTS: ATLETAS, LEYENDAS E HITOS ========== */
+/* Eventos: atletas, leyendas e hitos */
 
 .note {
     margin-top: 32px;
@@ -1218,7 +1200,7 @@ dd {
     line-height: 24px;
 }
 
-/* ========== PÁGINA CONTACT: DATOS Y FORMULARIO ========== */
+/* Contacto: datos y formulario */
 
 .contact {
     display: grid;
@@ -1452,7 +1434,7 @@ legend {
     padding-top: 0;
 }
 
-/* ========== PIE DE PÁGINA ========== */
+/* Pie de página */
 
 .footer {
     display: grid;
@@ -1567,7 +1549,7 @@ legend {
     font-size: 13px;
 }
 
-/* ========== DETALLES E INTERACCIÓN ========== */
+/* Detalles e interacción */
 
 html {
     scroll-behavior: smooth;
@@ -1645,8 +1627,6 @@ body::after {
     transform: scale(1.03) rotate(-1deg);
 }
 
-
-
 .cards li:hover {
     transform: translateX(10px);
 }
@@ -1656,7 +1636,7 @@ body::after {
     box-shadow: 0 0 0 2px var(--ocre);
 }
 
-/* ========== ANIMACIONES ========== */
+/* Animaciones */
 
 .hero-text>* {
     animation: subir 1.2s ease-out both;
@@ -1674,7 +1654,7 @@ body::after {
     animation-delay: .45s;
 }
 
-/* ========== MENÚ, FILTROS, ACORDEÓN, SPORTS Y CONTACTO ========== */
+/* Ajustes del menú, los filtros, el acordeón, deportes y contacto */
 
 .hero.page::after {
     background: linear-gradient(90deg, rgb(0 0 0 / .88), rgb(0 0 0 / .65) 50%, rgb(0 0 0 / .25));
@@ -1797,19 +1777,7 @@ dl div:hover {
     transform: translateY(-4px);
 }
 
-/* ========== VÍDEOS, SALTAR AL CONTENIDO Y CIFRAS ========== */
-
-
-
-
-
-
-
-
-
-
-
-
+/* Vídeos, acceso directo al contenido y cifras */
 
 .skip {
     position: absolute;
@@ -1826,23 +1794,9 @@ dl div:hover {
     top: 20px;
 }
 
-/* ========== VER MÁS VÍDEOS ========== */
+/* Mostrar más vídeos */
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* ========== SPORTS EN CUADRÍCULA ========== */
+/* Deportes en cuadrícula */
 
 .sports .sport {
     display: flex;
@@ -1898,7 +1852,7 @@ dl div:hover {
     margin-bottom: 24px;
 }
 
-/* ========== SIGNO + CENTRADO ========== */
+/* Centrar el signo más */
 
 .toggle::before,
 details[open] .toggle::before {
@@ -1908,7 +1862,7 @@ details[open] .toggle::before {
     background: linear-gradient(currentColor, currentColor) center / 16px 2px no-repeat, linear-gradient(currentColor, currentColor) center / 2px 16px no-repeat;
 }
 
-/* ========== VÍDEOS: PANELES QUE SE ABREN ========== */
+/* Paneles de vídeo desplegables */
 
 .reel {
     display: flex;
@@ -1979,7 +1933,7 @@ details[open] .toggle::before {
     font-size: 14px;
 }
 
-/* ========== CIFRAS EN BLOQUES DE COLOR ========== */
+/* Cifras sobre bloques de color */
 
 .stats {
     gap: 20px;
@@ -2012,7 +1966,7 @@ details[open] .toggle::before {
     color: var(--antracita);
 }
 
-/* ========== PREGUNTAS Y COMPETICIONES EN TARJETAS ========== */
+/* Preguntas y competiciones en tarjetas */
 
 .faq details,
 .competitions details {
@@ -2030,7 +1984,7 @@ details[open] .toggle::before {
     border-left-color: var(--carmesi);
 }
 
-/* ========== CRONOLOGÍA ========== */
+/* Cronología */
 
 .timeline {
     gap: 20px;
@@ -2056,7 +2010,7 @@ details[open] .toggle::before {
     color: #fff;
 }
 
-/* ========== PIE DE PÁGINA ========== */
+/* Pie de página */
 
 .footer {
     position: relative;
@@ -2074,15 +2028,6 @@ details[open] .toggle::before {
     text-transform: uppercase;
 }
 
-.footer::after {
-    content: 'APEX';
-    grid-column: 1 / -1;
-    text-align: center;
-    font: 400 clamp(110px, 24vw, 440px)/.95 var(--titular);
-    color: transparent;
-    -webkit-text-stroke: 2px #444;
-}
-
 .footer h2 {
     color: var(--ocre);
 }
@@ -2097,7 +2042,7 @@ details[open] .toggle::before {
     transform: translateX(8px);
 }
 
-/* ========== ANIMACIONES ========== */
+/* Animaciones */
 
 @keyframes subir {
     from {
@@ -2236,30 +2181,9 @@ details[open] .toggle::before {
     }
 }
 
-/* ========== VÍDEOS ========== */
+/* Vídeos */
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* El primer vídeo se ve grande */
-
-
-
+/* El primer vídeo ocupa más espacio que los demás */
 
 @media (max-width: 760px) {
     
@@ -2267,7 +2191,7 @@ details[open] .toggle::before {
     
 }
 
-/* ========== TABLET Y MÓVIL ========== */
+/* Ajustes para tablet y móvil */
 
 @media (max-width: 1100px) {
     .intro,
@@ -2503,7 +2427,7 @@ details::details-content {
     }
 }
 
-/* ========== DISEÑO MÓVIL ========== */
+/* Diseño para móvil */
 
 @media (max-width: 760px) {
     .nav {
@@ -2542,7 +2466,6 @@ details::details-content {
         scroll-margin-top: 80px;
     }
 
-
     .hero.home {
         height: 100vh;
         min-height: 620px;
@@ -2574,7 +2497,6 @@ details::details-content {
         font-size: 22px;
     }
 
-
     .section,
     .sports {
         padding: 56px 18px;
@@ -2589,7 +2511,6 @@ details::details-content {
     .clip-wrap {
         padding: 56px 18px;
     }
-
 
     .stats {
         gap: 12px;
@@ -2608,7 +2529,6 @@ details::details-content {
         font-size: 56px;
         line-height: 60px;
     }
-
 
     .bento {
         grid-template-columns: 1fr 1fr;
@@ -2637,11 +2557,9 @@ details::details-content {
         margin: 12px;
     }
 
-
     .feature {
         height: 520px;
     }
-
 
     .reel,
     .athletes,
@@ -2670,7 +2588,6 @@ details::details-content {
         animation: none;
     }
 
-
     .faq details,
     .competitions details {
         padding: 0 16px;
@@ -2685,7 +2602,6 @@ details::details-content {
         border-top: 8px solid var(--ocre);
     }
 
-
     .sports {
         gap: 20px;
     }
@@ -2697,7 +2613,6 @@ details::details-content {
     .sports .sport > .info-col {
         padding: 22px;
     }
-
 
     .footer {
         grid-template-columns: 1fr 1fr;
@@ -2725,5 +2640,192 @@ details::details-content {
     .tile.cta h3 {
         font-size: 34px;
         line-height: 38px;
+    }
+}
+
+/* En móvil: menú, cifras y carruseles */
+
+@media (max-width: 760px) {
+    /* Menú: solo ocupa lo que necesita */
+    .nav {
+        width: max-content;
+        max-width: 95%;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .nav nav {
+        flex: none;
+        gap: 2px;
+    }
+
+    /* Cifras: número a la izquierda y texto a la derecha */
+    .stats li,
+    .stats li:first-child,
+    .stats li + li {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 18px 20px;
+    }
+
+    .stats strong,
+    .stats strong.small {
+        flex: 0 0 132px;
+        font-size: 46px;
+        line-height: 52px;
+    }
+
+    .stats span {
+        margin: 0;
+    }
+
+    /* Carruseles sin barra de desplazamiento */
+    .reel,
+    .athletes,
+    .legends {
+        scrollbar-width: none;
+    }
+
+    .reel::-webkit-scrollbar,
+    .athletes::-webkit-scrollbar,
+    .legends::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+@media (max-width: 760px) {
+    .stats strong,
+    .stats strong.small {
+        flex-basis: 140px;
+        white-space: nowrap;
+        font-size: 40px;
+    }
+}
+
+
+/* En móvil: evitar que se corten las tarjetas */
+
+@media (max-width: 760px) {
+    /* Menú pegado arriba y opaco */
+    .nav {
+        top: 0;
+        width: 100%;
+        max-width: 100%;
+        padding: 10px 8px;
+        border-radius: 0 0 20px 20px;
+        background: var(--antracita);
+    }
+
+    body::after {
+        display: none;
+    }
+
+    /* Festival: foto arriba y texto debajo */
+    .feature {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .feature::after {
+        display: none;
+    }
+
+    .feature .bg {
+        height: 210px;
+    }
+
+    .feature-text {
+        padding: 24px 20px;
+    }
+
+    .boxes li {
+        flex: 1;
+        width: auto;
+    }
+
+    .feature .btn {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    /* Vídeos en dos columnas */
+    .reel {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        overflow: visible;
+        padding-bottom: 0;
+    }
+
+    .clip-card,
+    .clip-card:hover,
+    .clip-card:focus-visible {
+        height: 230px;
+    }
+
+    .clip-play {
+        top: 10px;
+        left: 10px;
+        width: 40px;
+        height: 40px;
+    }
+
+    .clip-info {
+        left: 12px;
+        bottom: 12px;
+    }
+
+    .clip-info strong {
+        font-size: 19px;
+    }
+
+    .clip-info span {
+        font-size: 12px;
+    }
+
+    /* Atletas: foto a la izquierda y texto a la derecha */
+    .athletes,
+    .legends {
+        flex-direction: column;
+        overflow: visible;
+        padding-bottom: 0;
+    }
+
+    .athlete {
+        flex: none;
+        grid-template-columns: 120px 1fr;
+        grid-template-rows: auto;
+    }
+
+    .athlete img {
+        height: 100%;
+        min-height: 190px;
+    }
+
+    .athlete div {
+        padding: 16px;
+    }
+
+    .athlete h3 {
+        font-size: 22px;
+        line-height: 26px;
+    }
+
+    .athlete p:first-child {
+        flex-wrap: wrap;
+    }
+
+    .legends article {
+        flex: none;
+        min-height: 0;
+    }
+}
+
+@media (max-width: 760px) {
+    .clip-info span {
+        display: block;
+        line-height: 16px;
     }
 }
