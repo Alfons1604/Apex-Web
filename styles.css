@@ -2074,7 +2074,14 @@ details[open] .toggle::before {
     text-transform: uppercase;
 }
 
-
+.footer::after {
+    content: 'APEX';
+    grid-column: 1 / -1;
+    text-align: center;
+    font: 400 clamp(110px, 24vw, 440px)/.95 var(--titular);
+    color: transparent;
+    -webkit-text-stroke: 2px #444;
+}
 
 .footer h2 {
     color: var(--ocre);
@@ -2493,5 +2500,230 @@ details::details-content {
     .clip-card:focus-visible {
         flex: none;
         height: 220px;
+    }
+}
+
+/* ========== DISEÑO MÓVIL ========== */
+
+@media (max-width: 760px) {
+    .nav {
+        position: fixed;
+        top: 10px;
+        left: 50%;
+        width: 95%;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 6px;
+        padding: 7px 8px;
+        border-radius: 40px;
+    }
+
+    .nav .logo {
+        font-size: 0;
+        gap: 0;
+    }
+
+    .nav nav {
+        order: 0;
+        flex: 1;
+        width: auto;
+        justify-content: space-between;
+        gap: 0;
+        font-size: 11px;
+        letter-spacing: .04em;
+    }
+
+    .nav nav a {
+        padding: 9px 9px;
+    }
+
+    section[id],
+    article[id] {
+        scroll-margin-top: 80px;
+    }
+
+
+    .hero.home {
+        height: 100vh;
+        min-height: 620px;
+    }
+
+    .hero.page,
+    .hero.hcontact {
+        height: 460px;
+    }
+
+    .hero-text,
+    .home .hero-text,
+    .hcontact .hero-text {
+        padding: 0 20px 36px;
+    }
+
+    .ctas .btn {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .ctas .btn.ghost {
+        justify-content: center;
+    }
+
+    .marquee {
+        height: 56px;
+        line-height: 56px;
+        font-size: 22px;
+    }
+
+
+    .section,
+    .sports {
+        padding: 56px 18px;
+    }
+
+    .section.flush,
+    .section.top0 {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .clip-wrap {
+        padding: 56px 18px;
+    }
+
+
+    .stats {
+        gap: 12px;
+        margin-top: 32px;
+    }
+
+    .stats li,
+    .stats li:first-child,
+    .stats li + li {
+        padding: 22px 24px;
+        border: 0;
+    }
+
+    .stats strong,
+    .stats strong.small {
+        font-size: 56px;
+        line-height: 60px;
+    }
+
+
+    .bento {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: none;
+        grid-auto-rows: 200px;
+        grid-template-areas: "skate skate" "snow surf" "bmx climb" "mtb mtb" "cta cta";
+        gap: 10px;
+    }
+
+    .tile h3,
+    .tile.skate h3 {
+        font-size: 24px;
+        line-height: 28px;
+    }
+
+    .tile p,
+    .chip-arrow {
+        display: none;
+    }
+
+    .tile > div:not(.cta) {
+        padding: 0 14px 14px;
+    }
+
+    .no {
+        margin: 12px;
+    }
+
+
+    .feature {
+        height: 520px;
+    }
+
+
+    .reel,
+    .athletes,
+    .legends {
+        display: flex;
+        flex-direction: row;
+        gap: 14px;
+        height: auto;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 14px;
+    }
+
+    .clip-card,
+    .clip-card:hover,
+    .clip-card:focus-visible {
+        flex: 0 0 76%;
+        height: 400px;
+        scroll-snap-align: start;
+    }
+
+    .athlete,
+    .legends article {
+        flex: 0 0 80%;
+        scroll-snap-align: start;
+        animation: none;
+    }
+
+
+    .faq details,
+    .competitions details {
+        padding: 0 16px;
+    }
+
+    .timeline li,
+    .timeline li:first-child,
+    .timeline li + li {
+        min-height: 0;
+        padding: 24px;
+        border-left: 0;
+        border-top: 8px solid var(--ocre);
+    }
+
+
+    .sports {
+        gap: 20px;
+    }
+
+    .sports .sport > img {
+        height: 220px;
+    }
+
+    .sports .sport > .info-col {
+        padding: 22px;
+    }
+
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px 16px;
+        padding: 56px 20px 32px;
+    }
+
+    .footer .brand,
+    .footer > div:nth-child(4) {
+        grid-column: 1 / -1;
+    }
+
+    .news {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 760px) {
+    .tile.cta {
+        padding: 20px 24px;
+        gap: 14px;
+    }
+
+    .tile.cta h3 {
+        font-size: 34px;
+        line-height: 38px;
     }
 }
