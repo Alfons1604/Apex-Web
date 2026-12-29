@@ -1,6 +1,6 @@
 # Apex
 
-Web de Apex, sobre deportes extremos.
+Web de Apex, sobre deportes extremos en alemania.
 
 **Ver online:** https://alfons1604.github.io/Apex-Web/
 
