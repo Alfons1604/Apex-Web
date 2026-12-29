@@ -18,7 +18,7 @@
     interpolate-size: allow-keywords;
 }
 
-/* Estilos base y tipografía */
+/* Base y tipografía */
 
 * {
     box-sizing: border-box;
@@ -782,12 +782,8 @@ h2 {
 .competitions:has(#ef-skate:checked) details:not([data-tags~=skate]),
 .competitions:has(#ef-snow:checked) details:not([data-tags~=snow]),
 .competitions:has(#ef-mtb:checked) details:not([data-tags~=mtb]),
-.competitions:has(#ef-surf:checked) details {
+.competitions:has(#ef-surf:checked) details:not([data-tags~=surf]) {
     display: none;
-}
-
-.competitions:has(#ef-surf:checked) .empty {
-    display: block;
 }
 
 /* Inicio: vídeos */
@@ -919,113 +915,12 @@ details > p {
 
 /* Página de deportes: diseño en zigzag */
 
-.sports {
-    flex-direction: column;
-    padding: 80px var(--lado);
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 32px;
-    padding-top: 80px;
-}
-
-.sport {
-    display: grid;
-    grid-template-columns: 560fr 544fr;
-    column-gap: 72px;
-    align-items: center;
-    background: #fff;
-    padding: 40px;
-    border-radius: 20px;
-    border-top: 8px solid var(--carmesi);
-    box-shadow: 0 18px 40px rgb(0 0 0 / .12);
-}
-
-.sport > img {
-    width: 100%;
-    object-fit: cover;
-    border-radius: 8px;
-    height: 560px;
-}
-
-.sport:nth-child(even) {
-    grid-template-columns: 544fr 560fr;
-    background: var(--antracita);
-    color: var(--alabastro);
-    border-top-color: var(--ocre);
-}
-
-.sport:nth-child(even) > img {
-    grid-column: 2;
-    grid-row: 1;
-}
-
-.sport:nth-child(even) > .info-col {
-    grid-column: 1;
-    grid-row: 1;
-}
-
 .num {
     display: block;
     font-size: 72px;
     line-height: 76px;
     color: transparent;
     -webkit-text-stroke: 2px var(--carmesi);
-}
-
-.sport h2 {
-    margin-top: 16px;
-}
-
-.desc {
-    margin-top: 16px;
-    color: var(--texto-2);
-    font-size: 16px;
-    line-height: 26px;
-}
-
-dl {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    margin: 20px 0;
-    border: 1px solid var(--acero);
-    border-radius: 16px;
-}
-
-dl div {
-    padding: 14px 16px;
-    transition: background-color .4s ease, transform .4s ease;
-}
-
-dl div + div {
-    border-left: 1px solid var(--acero);
-}
-
-dt {
-    color: var(--carmesi);
-    font-size: 11px;
-    line-height: 12px;
-    font-weight: 800;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-}
-
-dd {
-    margin-top: 6px;
-    font-size: 14px;
-    line-height: 20px;
-    font-weight: 600;
-}
-
-.sport summary {
-    grid-template-columns: 96px 1fr 40px;
-}
-
-.sport details > p {
-    padding-right: 72px;
-}
-
-.sport .btn {
-    margin-top: 22px;
 }
 
 /* Eventos: atletas, leyendas e hitos */
@@ -1600,8 +1495,7 @@ body::after {
 }
 
 .tile img,
-.athlete img,
-.sport>img {
+.athlete img {
     transition: transform .9s ease;
 }
 
@@ -1621,10 +1515,6 @@ body::after {
 .tile:focus-visible img,
 .athlete:hover img {
     transform: scale(1.04);
-}
-
-.sport>img:hover {
-    transform: scale(1.03) rotate(-1deg);
 }
 
 .cards li:hover {
@@ -1654,7 +1544,7 @@ body::after {
     animation-delay: .45s;
 }
 
-/* Ajustes del menú, los filtros, el acordeón, deportes y contacto */
+/* Menú, filtros, acordeón, sports y contacto */
 
 .hero.page::after {
     background: linear-gradient(90deg, rgb(0 0 0 / .88), rgb(0 0 0 / .65) 50%, rgb(0 0 0 / .25));
@@ -1711,52 +1601,6 @@ summary:hover .title {
     color: var(--carmesi);
 }
 
-.sport .num {
-    font-size: 130px;
-    line-height: 136px;
-}
-
-.sport:nth-child(even) .desc {
-    color: #C3CAD6;
-}
-
-.sport:nth-child(even) .num {
-    -webkit-text-stroke-color: var(--ocre);
-}
-
-.sport:nth-child(even) dt {
-    color: var(--ocre);
-}
-
-.sport:nth-child(even) .meta {
-    color: var(--ocre);
-}
-
-.sport:nth-child(even) summary:hover .title {
-    color: var(--ocre);
-}
-
-.sport:nth-child(even) details[open] .title {
-    color: var(--ocre);
-}
-
-.sport:nth-child(even) details > p {
-    color: #C3CAD6;
-}
-
-.sport:nth-child(even) .toggle {
-    color: var(--alabastro);
-}
-
-.sport:nth-child(even) details[open] .toggle {
-    color: var(--antracita);
-}
-
-dl div:hover {
-    background: rgb(255 204 0 / .2);
-    transform: translateY(-5px);
-}
-
 .cards li:hover i {
     transform: rotate(360deg);
 }
@@ -1777,7 +1621,7 @@ dl div:hover {
     transform: translateY(-4px);
 }
 
-/* Vídeos, acceso directo al contenido y cifras */
+/* Vídeos, saltar al contenido y cifras */
 
 .skip {
     position: absolute;
@@ -1794,65 +1638,11 @@ dl div:hover {
     top: 20px;
 }
 
-/* Mostrar más vídeos */
+/* Ver más vídeos */
 
-/* Deportes en cuadrícula */
+/* Sports en cuadrícula */
 
-.sports .sport {
-    display: flex;
-    flex-direction: column;
-    padding: 0;
-    overflow: hidden;
-}
-
-.sports .sport > img {
-    width: 100%;
-    height: 300px;
-    border-radius: 0;
-    animation: none;
-}
-
-.sports .sport > .info-col {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    padding: 28px;
-    animation: none;
-}
-
-.sports .sport .num {
-    font-size: 56px;
-    line-height: 60px;
-}
-
-.sports .sport h2 {
-    margin-top: 8px;
-    font-size: 42px;
-}
-
-.sports .desc {
-    min-height: 78px;
-}
-
-.sports summary {
-    grid-template-columns: 64px 1fr 40px;
-    column-gap: 12px;
-}
-
-.sports details > p {
-    padding: 0 0 20px 76px;
-}
-
-.sports .btn {
-    align-self: flex-start;
-    margin-top: auto;
-}
-
-.sports .accordions {
-    margin-bottom: 24px;
-}
-
-/* Centrar el signo más */
+/* Signo + centrado */
 
 .toggle::before,
 details[open] .toggle::before {
@@ -1862,7 +1652,7 @@ details[open] .toggle::before {
     background: linear-gradient(currentColor, currentColor) center / 16px 2px no-repeat, linear-gradient(currentColor, currentColor) center / 2px 16px no-repeat;
 }
 
-/* Paneles de vídeo desplegables */
+/* Vídeos: paneles que se abren */
 
 .reel {
     display: flex;
@@ -1933,7 +1723,7 @@ details[open] .toggle::before {
     font-size: 14px;
 }
 
-/* Cifras sobre bloques de color */
+/* Cifras en bloques de color */
 
 .stats {
     gap: 20px;
@@ -2150,20 +1940,6 @@ details[open] .toggle::before {
         animation-range: entry 0% entry 100%;
     }
 
-    .sport>img,
-    .sport:nth-child(even)>.info-col {
-        animation: izquierda linear both;
-        animation-timeline: view();
-        animation-range: entry 0% entry 100%;
-    }
-
-    .sport>.info-col,
-    .sport:nth-child(even)>img {
-        animation: derecha linear both;
-        animation-timeline: view();
-        animation-range: entry 0% entry 100%;
-    }
-
     .marquee {
         animation: deslizar linear both;
         animation-timeline: view();
@@ -2174,39 +1950,18 @@ details[open] .toggle::before {
         animation-timeline: scroll();
     }
 
-    .sports .sport {
-        animation: subir linear both;
-        animation-timeline: view();
-        animation-range: entry 0% entry 60%;
-    }
 }
 
 /* Vídeos */
 
-/* El primer vídeo ocupa más espacio que los demás */
-
-@media (max-width: 760px) {
-    
-
-    
-}
-
-/* Ajustes para tablet y móvil */
+/* Tablet y móvil */
 
 @media (max-width: 1100px) {
-    .intro,
+.intro,
 .faq,
-.contact,
-.sport,
-.sport:nth-child(even) {
+.contact {
         grid-template-columns: 1fr;
         gap: 40px;
-    }
-
-    .sport:nth-child(even) > img,
-.sport:nth-child(even) > .info-col {
-        grid-column: auto;
-        grid-row: auto;
     }
 
     .copy {
@@ -2227,10 +1982,6 @@ details[open] .toggle::before {
         grid-template-columns: 1fr 1fr;
     }
 
-    .sports {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
     .nav .btn {
         display: none;
     }
@@ -2241,8 +1992,7 @@ details[open] .toggle::before {
 }
 
 @media (max-width: 760px) {
-    .section,
-.sports {
+.section {
         padding-block: 72px;
     }
 
@@ -2333,22 +2083,10 @@ details[open] .toggle::before {
         height: 96px;
     }
 
-    .sport > img {
-        height: 420px;
-        grid-row: auto;
-    }
+    
 
-    dl {
-        grid-template-columns: 1fr;
-    }
-
-    dl div + div {
-        border-left: 0;
-        border-top: 1px solid var(--acero);
-    }
-
-    summary,
-.sport summary {
+    
+summary {
         grid-template-columns: 1fr 48px;
         padding: 12px 0;
     }
@@ -2356,9 +2094,7 @@ details[open] .toggle::before {
     .meta {
         grid-column: 1 / -1;
     }
-
-    details > p,
-.sport details > p {
+details > p {
         padding: 0 0 24px;
     }
 
@@ -2372,10 +2108,6 @@ details[open] .toggle::before {
         padding: 10px;
     }
 
-    .sport {
-        padding: 20px;
-    }
-
     .stats li + li {
         border-left: 0;
         border-top: 1px solid var(--acero);
@@ -2387,14 +2119,6 @@ details[open] .toggle::before {
     }
 
     .timeline li {
-        padding-left: 0;
-    }
-
-    .sports {
-        grid-template-columns: 1fr;
-    }
-
-    .sports details > p {
         padding-left: 0;
     }
 
@@ -2427,7 +2151,7 @@ details::details-content {
     }
 }
 
-/* Diseño para móvil */
+/* Diseño móvil */
 
 @media (max-width: 760px) {
     .nav {
@@ -2496,9 +2220,7 @@ details::details-content {
         line-height: 56px;
         font-size: 22px;
     }
-
-    .section,
-    .sports {
+.section {
         padding: 56px 18px;
     }
 
@@ -2602,18 +2324,6 @@ details::details-content {
         border-top: 8px solid var(--ocre);
     }
 
-    .sports {
-        gap: 20px;
-    }
-
-    .sports .sport > img {
-        height: 220px;
-    }
-
-    .sports .sport > .info-col {
-        padding: 22px;
-    }
-
     .footer {
         grid-template-columns: 1fr 1fr;
         gap: 28px 16px;
@@ -2643,10 +2353,9 @@ details::details-content {
     }
 }
 
-/* En móvil: menú, cifras y carruseles */
+/* Móvil: menú, cifras y carruseles */
 
 @media (max-width: 760px) {
-    /* Menú: solo ocupa lo que necesita */
     .nav {
         width: max-content;
         max-width: 95%;
@@ -2659,7 +2368,6 @@ details::details-content {
         gap: 2px;
     }
 
-    /* Cifras: número a la izquierda y texto a la derecha */
     .stats li,
     .stats li:first-child,
     .stats li + li {
@@ -2680,7 +2388,6 @@ details::details-content {
         margin: 0;
     }
 
-    /* Carruseles sin barra de desplazamiento */
     .reel,
     .athletes,
     .legends {
@@ -2703,11 +2410,9 @@ details::details-content {
     }
 }
 
-
-/* En móvil: evitar que se corten las tarjetas */
+/* Móvil: tarjetas sin cortes */
 
 @media (max-width: 760px) {
-    /* Menú pegado arriba y opaco */
     .nav {
         top: 0;
         width: 100%;
@@ -2721,7 +2426,6 @@ details::details-content {
         display: none;
     }
 
-    /* Festival: foto arriba y texto debajo */
     .feature {
         display: flex;
         flex-direction: column;
@@ -2750,7 +2454,6 @@ details::details-content {
         justify-content: space-between;
     }
 
-    /* Vídeos en dos columnas */
     .reel {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -2785,7 +2488,6 @@ details::details-content {
         font-size: 12px;
     }
 
-    /* Atletas: foto a la izquierda y texto a la derecha */
     .athletes,
     .legends {
         flex-direction: column;
@@ -2827,5 +2529,537 @@ details::details-content {
     .clip-info span {
         display: block;
         line-height: 16px;
+    }
+}
+
+/* Contenido nuevo y tablet */
+
+.timeline {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (min-width: 761px) and (max-width: 1100px) {
+    .reel {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        height: auto;
+    }
+
+    .clip-card {
+        height: 320px;
+    }
+
+    .stats li,
+    .stats li:first-child {
+        padding: 24px 20px;
+    }
+
+    .stats strong,
+    .stats strong.small {
+        font-size: 48px;
+        line-height: 56px;
+    }
+
+    .timeline {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 760px) {
+    .timeline {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Ajustes de tablet */
+@media (min-width: 761px) and (max-width: 1100px) {
+    
+
+    
+
+    
+
+    
+
+    
+
+    .feature {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .feature::after {
+        display: none;
+    }
+
+    .feature .bg {
+        height: 340px;
+    }
+}
+
+/* Deportes */
+
+/* Bloques de información */
+.info h2 {
+    margin-bottom: 32px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.info-grid article {
+    padding: 32px;
+    border-top: 8px solid var(--carmesi);
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 12px 28px rgb(0 0 0 / .08);
+}
+
+.info-grid h3 {
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+
+@media (max-width: 1100px) {
+    
+
+    
+
+    
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Página Sports: botones para saltar a cada deporte */
+.jump {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 24px var(--lado);
+    background: var(--antracita);
+}
+
+.jump a {
+    padding: 10px 22px;
+    border: 1px solid var(--acero);
+    border-radius: 999px;
+    color: var(--alabastro);
+    font-weight: 600;
+    transition: background-color .4s ease, color .4s ease;
+}
+
+.jump a:hover {
+    background: var(--ocre);
+    color: var(--antracita);
+}
+
+/* Ficha de cada deporte: foto + datos arriba y lectura debajo */
+.sports {
+    display: flex;
+    flex-direction: column;
+    gap: 96px;
+    padding: 96px var(--lado);
+}
+
+.sport {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "foto datos" "texto texto";
+    overflow: hidden;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 18px 40px rgb(0 0 0 / .12);
+}
+
+.sport:nth-child(even) {
+    grid-template-areas: "datos foto" "texto texto";
+}
+
+.photo {
+    grid-area: foto;
+    position: relative;
+    min-height: 500px;
+    overflow: hidden;
+}
+
+.photo img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .9s ease;
+}
+
+.photo:hover img {
+    transform: scale(1.04);
+}
+
+.photo .num {
+    position: absolute;
+    left: 32px;
+    bottom: 16px;
+    color: #fff;
+    font-size: 110px;
+    line-height: 1.1;
+    text-shadow: 0 4px 20px rgb(0 0 0 / .7);
+}
+
+.info-col {
+    grid-area: datos;
+    min-width: 0;
+    padding: 48px;
+}
+
+.sport h2 {
+    font-size: 64px;
+}
+
+.desc {
+    margin-top: 12px;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+dl {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 24px 0;
+    border: 1px solid var(--acero);
+    border-radius: 16px;
+}
+
+dl div {
+    padding: 14px 16px;
+}
+
+dl div + div {
+    border-left: 1px solid var(--acero);
+}
+
+dt {
+    color: var(--carmesi);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+dd {
+    margin-top: 6px;
+    font-size: 15px;
+    line-height: 21px;
+    font-weight: 600;
+}
+
+/* Pestañas */
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 28px;
+}
+
+.tabs label {
+    padding: 7px 16px;
+    border: 1.5px solid var(--acero);
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color .4s ease, color .4s ease;
+}
+
+.tabs input:checked + label {
+    background: var(--carmesi);
+    border-color: var(--carmesi);
+    color: #fff;
+}
+
+.tabs input:focus-visible + label {
+    outline: 2px solid var(--ocre);
+    outline-offset: 2px;
+}
+
+.panel {
+    display: none;
+    order: 1;
+    width: 100%;
+    min-height: 80px;
+    margin-top: 8px;
+    line-height: 27px;
+}
+
+.panel a {
+    text-decoration: underline;
+}
+
+.t1:checked ~ .p1,
+.t2:checked ~ .p2,
+.t3:checked ~ .p3,
+.t4:checked ~ .p4,
+.t5:checked ~ .p5,
+.t6:checked ~ .p6,
+.t7:checked ~ .p7 {
+    display: block;
+}
+
+/* Textos descriptivos de deportes */
+.story {
+    grid-area: texto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    padding: 48px;
+    border-top: 6px solid var(--carmesi);
+}
+
+.story h3 {
+    margin-bottom: 14px;
+    font-size: 26px;
+    line-height: 32px;
+}
+
+.story p {
+    color: var(--texto-2);
+    font-size: 17px;
+    line-height: 30px;
+}
+
+/* Tarjetas alternas de deportes */
+.sport:nth-child(even) {
+    background: var(--antracita);
+    color: var(--alabastro);
+}
+
+.sport:nth-child(even) .story {
+    border-color: var(--ocre);
+}
+
+.sport:nth-child(even) .story p {
+    color: var(--texto-2-oscuro);
+}
+
+.sport:nth-child(even) dt,
+.sport:nth-child(even) .story h3 {
+    color: var(--ocre);
+}
+
+/* Menú en pantalla grande */
+@media (min-width: 1101px) {
+    .nav {
+        width: calc(100% - 2 * var(--lado));
+        max-width: 1520px;
+    }
+
+    .nav nav {
+        gap: 24px;
+        font-size: 14px;
+    }
+
+    .section {
+        padding-top: 120px;
+        padding-bottom: 120px;
+    }
+
+    .section.flush {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .section.top0 {
+        padding-top: 0;
+    }
+}
+
+/* Diseño para tablet */
+@media (max-width: 1100px) {
+    .sport,
+    .sport:nth-child(even) {
+        grid-template-columns: 1fr;
+        grid-template-areas: "foto" "datos" "texto";
+    }
+
+    .photo {
+        min-height: 380px;
+    }
+
+    .story {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+}
+
+/* Móvil */
+@media (max-width: 760px) {
+    .jump {
+        gap: 8px;
+        padding: 16px;
+    }
+
+    .jump a {
+        padding: 6px 14px;
+        font-size: 13px;
+    }
+
+    .sports {
+        gap: 32px;
+        padding: 32px 14px;
+    }
+
+    .photo {
+        min-height: 230px;
+    }
+
+    .photo .num {
+        left: 18px;
+        font-size: 64px;
+    }
+
+    .info-col,
+    .story {
+        padding: 22px;
+    }
+
+    .sport h2 {
+        font-size: 38px;
+    }
+
+    .desc {
+        font-size: 17px;
+        line-height: 27px;
+    }
+
+    dl {
+        grid-template-columns: 1fr;
+    }
+
+    dl div + div {
+        border-left: 0;
+        border-top: 1px solid var(--acero);
+    }
+
+    .story p {
+        font-size: 16px;
+        line-height: 27px;
+    }
+}
+
+/* Home: lugares con foto */
+.places article {
+    overflow: hidden;
+}
+
+.places .info-grid article img {
+    width: calc(100% + 64px);
+    height: 260px;
+    margin: -32px 0 24px -32px;
+    object-fit: cover;
+}
+
+.info-grid p {
+    line-height: 28px;
+}
+
+/* Home: consejos sobre fondo negro */
+.safe {
+    background: var(--antracita);
+    color: var(--alabastro);
+}
+
+.safe .info-grid article {
+    background: var(--antracita-2);
+    border-top-color: var(--ocre);
+}
+
+.safe h3 {
+    color: var(--ocre);
+}
+
+.safe + .section.flush {
+    padding-top: 96px;
+}
+
+@media (max-width: 1100px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 760px) {
+    .safe + .section.flush {
+        padding-top: 56px;
+    }
+
+    .places .info-grid article img {
+        height: 200px;
+    }
+}
+
+.section + .places,
+.competitions + .info,
+.contact + .info {
+    padding-top: 0;
+}
+
+.info + .faq {
+    padding-top: 0;
+}
+
+.safe .eyebrow {
+    color: var(--ocre);
+}
+
+/* Textos largos de Events y del festival */
+.competitions details > p + p {
+    margin-top: -8px;
+}
+
+.legends {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.timeline {
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.festival {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    margin-top: 32px;
+    line-height: 29px;
+}
+
+.festival strong {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--carmesi);
+    font: 400 24px/30px var(--titular);
+    text-transform: uppercase;
+}
+
+@media (max-width: 1100px) {
+    .legends,
+    .timeline {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .festival {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 760px) {
+    .legends,
+    .timeline {
+        grid-template-columns: 1fr;
     }
 }
