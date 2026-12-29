@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap');
 
-/* ========== 1. 1. COLORES Y VARIABLES ========== */
+/* ========== COLORES Y VARIABLES ========== */
 
 :root {
     --alabastro: #ECEDEF;
@@ -18,7 +18,7 @@
     interpolate-size: allow-keywords;
 }
 
-/* ========== 2. 2. BASE Y TIPOGRAFÍA ========== */
+/* ========== BASE Y TIPOGRAFÍA ========== */
 
 * {
     box-sizing: border-box;
@@ -95,7 +95,7 @@ h2 {
     line-height: 1.08;
 }
 
-/* ========== 3. 3. SECCIONES Y TITULARES ========== */
+/* ========== SECCIONES Y TITULARES ========== */
 
 .section {
     padding: 104px var(--lado);
@@ -168,7 +168,7 @@ h2 {
     line-height: 26px;
 }
 
-/* ========== 4. 4. LOGO, MENÚ Y BOTONES ========== */
+/* ========== LOGO, MENÚ Y BOTONES ========== */
 
 .logo {
     display: inline-flex;
@@ -294,7 +294,7 @@ h2 {
     color: var(--alabastro);
 }
 
-/* ========== 5. 5. PORTADAS ========== */
+/* ========== PORTADAS ========== */
 
 .hero {
     display: grid;
@@ -452,7 +452,7 @@ h2 {
     letter-spacing: .02em;
 }
 
-/* ========== 6. 6. HOME: PRESENTACIÓN Y CIFRAS ========== */
+/* ========== HOME: PRESENTACIÓN Y CIFRAS ========== */
 
 .intro {
     display: grid;
@@ -518,7 +518,7 @@ h2 {
     text-transform: uppercase;
 }
 
-/* ========== 7. 7. HOME: MOSAICO DE DEPORTES (GRID-TEMPLATE-AREAS) ========== */
+/* ========== HOME: MOSAICO DE DEPORTES (GRID-TEMPLATE-AREAS) ========== */
 
 .bento {
     display: grid;
@@ -653,7 +653,7 @@ h2 {
     line-height: 52px;
 }
 
-/* ========== 8. 8. HOME: FESTIVAL DESTACADO ========== */
+/* ========== HOME: FESTIVAL DESTACADO ========== */
 
 .feature {
     display: grid;
@@ -739,7 +739,7 @@ h2 {
     letter-spacing: 0;
 }
 
-/* ========== 9. 9. FILTROS ========== */
+/* ========== FILTROS ========== */
 
 .filters {
     display: flex;
@@ -790,7 +790,7 @@ h2 {
     display: block;
 }
 
-/* ========== 10. 10. HOME: VÍDEOS ========== */
+/* ========== HOME: VÍDEOS ========== */
 
 
 
@@ -810,7 +810,7 @@ h2 {
 
 
 
-/* ========== 11. 11. DESPLEGABLES (PREGUNTAS Y EVENTOS) ========== */
+/* ========== DESPLEGABLES (PREGUNTAS Y EVENTOS) ========== */
 
 .faq {
     display: grid;
@@ -891,7 +891,7 @@ details > p {
     line-height: 26px;
 }
 
-/* ========== 12. 12. LLAMADA "ENVÍA TU VÍDEO" ========== */
+/* ========== LLAMADA "ENVÍA TU VÍDEO" ========== */
 
 .clip-wrap {
     padding: 0 var(--lado) 80px;
@@ -935,7 +935,7 @@ details > p {
     background: var(--carmesi);
 }
 
-/* ========== 13. 13. PÁGINA SPORTS (ZIGZAG) ========== */
+/* ========== PÁGINA SPORTS (ZIGZAG) ========== */
 
 .sports {
     flex-direction: column;
@@ -1046,7 +1046,7 @@ dd {
     margin-top: 22px;
 }
 
-/* ========== 14. 14. PÁGINA EVENTS: ATLETAS, LEYENDAS E HITOS ========== */
+/* ========== PÁGINA EVENTS: ATLETAS, LEYENDAS E HITOS ========== */
 
 .note {
     margin-top: 32px;
@@ -1218,7 +1218,7 @@ dd {
     line-height: 24px;
 }
 
-/* ========== 15. 15. PÁGINA CONTACT: DATOS Y FORMULARIO ========== */
+/* ========== PÁGINA CONTACT: DATOS Y FORMULARIO ========== */
 
 .contact {
     display: grid;
@@ -1452,7 +1452,7 @@ legend {
     padding-top: 0;
 }
 
-/* ========== 16. 16. PIE DE PÁGINA ========== */
+/* ========== PIE DE PÁGINA ========== */
 
 .footer {
     display: grid;
@@ -1567,7 +1567,7 @@ legend {
     font-size: 13px;
 }
 
-/* ========== 17. DETALLES E INTERACCIÓN ========== */
+/* ========== DETALLES E INTERACCIÓN ========== */
 
 html {
     scroll-behavior: smooth;
@@ -1656,7 +1656,7 @@ body::after {
     box-shadow: 0 0 0 2px var(--ocre);
 }
 
-/* ========== 18. ANIMACIONES ========== */
+/* ========== ANIMACIONES ========== */
 
 .hero-text>* {
     animation: subir 1.2s ease-out both;
@@ -1674,7 +1674,7 @@ body::after {
     animation-delay: .45s;
 }
 
-/* ========== 19. MENÚ, FILTROS, ACORDEÓN, SPORTS Y CONTACTO ========== */
+/* ========== MENÚ, FILTROS, ACORDEÓN, SPORTS Y CONTACTO ========== */
 
 .hero.page::after {
     background: linear-gradient(90deg, rgb(0 0 0 / .88), rgb(0 0 0 / .65) 50%, rgb(0 0 0 / .25));
@@ -1797,7 +1797,7 @@ dl div:hover {
     transform: translateY(-4px);
 }
 
-/* ========== 20. VÍDEOS, SALTAR AL CONTENIDO Y CIFRAS ========== */
+/* ========== VÍDEOS, SALTAR AL CONTENIDO Y CIFRAS ========== */
 
 
 
@@ -1826,7 +1826,7 @@ dl div:hover {
     top: 20px;
 }
 
-/* ========== 21. VER MÁS VÍDEOS ========== */
+/* ========== VER MÁS VÍDEOS ========== */
 
 
 
@@ -1842,7 +1842,7 @@ dl div:hover {
 
 
 
-/* ========== 22. SPORTS EN CUADRÍCULA ========== */
+/* ========== SPORTS EN CUADRÍCULA ========== */
 
 .sports .sport {
     display: flex;
@@ -1898,7 +1898,7 @@ dl div:hover {
     margin-bottom: 24px;
 }
 
-/* ========== 23. SIGNO + CENTRADO ========== */
+/* ========== SIGNO + CENTRADO ========== */
 
 .toggle::before,
 details[open] .toggle::before {
@@ -2097,7 +2097,7 @@ details[open] .toggle::before {
     transform: translateX(8px);
 }
 
-/* ========== 24. ANIMACIONES ========== */
+/* ========== ANIMACIONES ========== */
 
 @keyframes subir {
     from {
@@ -2267,7 +2267,7 @@ details[open] .toggle::before {
     
 }
 
-/* ========== 25. TABLET Y MÓVIL ========== */
+/* ========== TABLET Y MÓVIL ========== */
 
 @media (max-width: 1100px) {
     .intro,
